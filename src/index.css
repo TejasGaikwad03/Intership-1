@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;
+    --foreground: 30 10% 12%;
+
+    --card: 40 25% 97%;
+    --card-foreground: 30 10% 12%;
+
+    --popover: 40 20% 98%;
+    --popover-foreground: 30 10% 12%;
+
+    --primary: 24 80% 50%;
+    --primary-foreground: 40 20% 98%;
+
+    --secondary: 40 15% 92%;
+    --secondary-foreground: 30 10% 25%;
+
+    --muted: 40 12% 94%;
+    --muted-foreground: 30 8% 50%;
+
+    --accent: 24 60% 94%;
+    --accent-foreground: 24 80% 35%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 15% 88%;
+    --input: 35 15% 88%;
+    --ring: 24 80% 50%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 40 20% 96%;
+    --sidebar-foreground: 30 10% 25%;
+    --sidebar-primary: 24 80% 50%;
+    --sidebar-primary-foreground: 40 20% 98%;
+    --sidebar-accent: 24 60% 94%;
+    --sidebar-accent-foreground: 24 80% 35%;
+    --sidebar-border: 35 15% 88%;
+    --sidebar-ring: 24 80% 50%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  .dark {
+    --background: 30 10% 8%;
+    --foreground: 40 15% 92%;
+
+    --card: 30 10% 11%;
+    --card-foreground: 40 15% 92%;
+
+    --popover: 30 10% 11%;
+    --popover-foreground: 40 15% 92%;
+
+    --primary: 24 80% 55%;
+    --primary-foreground: 30 10% 8%;
+
+    --secondary: 30 10% 16%;
+    --secondary-foreground: 40 15% 85%;
+
+    --muted: 30 8% 18%;
+    --muted-foreground: 40 10% 55%;
+
+    --accent: 24 40% 18%;
+    --accent-foreground: 24 70% 70%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 8% 20%;
+    --input: 30 8% 20%;
+    --ring: 24 80% 55%;
+
+    --sidebar-background: 30 10% 10%;
+    --sidebar-foreground: 40 15% 85%;
+    --sidebar-primary: 24 80% 55%;
+    --sidebar-primary-foreground: 30 10% 8%;
+    --sidebar-accent: 24 40% 18%;
+    --sidebar-accent-foreground: 24 70% 70%;
+    --sidebar-border: 30 8% 20%;
+    --sidebar-ring: 24 80% 55%;
+
+    --success: 142 60% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
